@@ -1,1 +1,7 @@
-﻿Console.WriteLine("Hello, World!");
+﻿class Hello()
+{
+    void allHelo()
+    {
+        Console.WriteLine("Hello, World!");
+    }
+}
